@@ -4,515 +4,293 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vibhas Tallapalli | Engineering, Software &amp; Quant</title>
-    <meta name="description" content="Vibhas Tallapalli, Nanotechnology Engineering at the University of Waterloo. On-device AI, zero-knowledge apps, ML models, options pricing, and mechanical design. Seeking Summer 2027 co-op.">
-    <meta property="og:title" content="Vibhas Tallapalli | Engineering, Software &amp; Quant">
-    <meta property="og:description" content="Waterloo engineering student building AI apps, quant tools, ML models, and hardware.">
+    <title>Vibhas Tallapalli</title>
+    <meta name="description" content="Vibhas Tallapalli, Nanotechnology Engineering at the University of Waterloo. On-device AI, zero-knowledge apps, ML models, options pricing, and mechanical design. Looking for a Summer 2027 co-op.">
+    <meta property="og:title" content="Vibhas Tallapalli">
+    <meta property="og:description" content="Waterloo engineering student. AI apps, quant tools, ML models, and hardware.">
     <meta property="og:image" content="https://vibhastallapalli.github.io/Assets/headshot_web.jpg">
     <link rel="icon" href="Assets/loo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="nav">
-        <div class="nav-inner">
-            <a href="#top" class="brand">Vibhas Tallapalli</a>
-            <nav aria-label="Primary">
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
-                <a href="#resume" class="nav-cta">Resume</a>
-            </nav>
-        </div>
+    <header class="top">
+        <a href="#main" class="name-link">Vibhas Tallapalli</a>
+        <nav aria-label="Primary">
+            <a href="#work">Work</a>
+            <a href="#projects">Projects</a>
+            <a href="#resume">Resume</a>
+            <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub</a>
+        </nav>
     </header>
 
     <main id="main">
-        <!-- HERO -->
-        <section class="hero" id="top">
-            <div class="hero-text">
-                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 co-op · May to August</p>
+        <section class="intro">
+            <img class="portrait" src="Assets/headshot_web.jpg" alt="Vibhas Tallapalli" width="597" height="800">
+            <div>
                 <h1>Vibhas Tallapalli</h1>
-                <p class="lead">Nanotechnology Engineering at the University of Waterloo. I build things that run on real data and real hardware: on-device AI, zero-knowledge apps, ML models, options pricing engines, and vehicle frame parts for Honda.</p>
-                <div class="hero-actions">
-                    <a href="#projects" class="btn btn-primary">See projects</a>
-                    <a href="#resume" class="btn">Resumes</a>
-                    <a href="mailto:vtallapa@uwaterloo.ca" class="btn btn-ghost">vtallapa@uwaterloo.ca</a>
+                <p>I study Nanotechnology Engineering at the University of Waterloo. This past summer at <a href="#work">Linear Automation</a> I designed Honda frame parts and wrote the Python tools that checked our drawings and part lists. On my own time I build things that take a number and make it mean something: an on-device AI referee, a zero-knowledge rental application, a yellow card model, an options pricer.</p>
+                <p class="now"><span class="label">Now</span> Looking for a Summer 2027 co-op, May to August. <a href="mailto:vtallapa@uwaterloo.ca">vtallapa@uwaterloo.ca</a></p>
+                <p class="links">
+                    <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="#resume">Resume (3 versions)</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- WORK -->
+        <section id="work">
+            <h2>Work</h2>
+
+            <article class="role">
+                <div class="when">Apr – Aug 2026<br><span>Barrie, ON</span></div>
+                <div>
+                    <h3>Linear Automation <span class="title">Engineering Intern</span></h3>
+                    <ul>
+                        <li>Wrote a Python script that sets decimal precision on 20+ SolidWorks drawings for Honda from feature type and our GD&amp;T standards. Precision review comments dropped 90%.</li>
+                        <li>Built a Python + SQL check that compares CAD part lists (300+ parts) against purchasing records and flags missing parts and quantity mismatches. Verifying a package went from 90 minutes to 15.</li>
+                        <li>Designed and validated 5+ Honda frame components in SolidWorks, 30% lighter through material and geometry changes while holding 300+ lb loads.</li>
+                        <li>Converted a 50+ hole manifold from metric to NPT over 6 revisions, and produced 100+ production drawings for 6 senior engineers.</li>
+                    </ul>
+                    <div class="thumbs">
+                        <img src="Assets/linear_main.png" alt="SolidWorks model of a frame component" loading="lazy">
+                        <img src="Assets/linear_2.png" alt="Frame component drawing detail" loading="lazy">
+                    </div>
                 </div>
-                <ul class="socials">
-                    <li><a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub ↗</a></li>
-                    <li><a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-                </ul>
-            </div>
-            <div class="hero-photo">
-                <img src="Assets/headshot_web.jpg" alt="Portrait of Vibhas Tallapalli" width="597" height="800">
-            </div>
-        </section>
+            </article>
 
-        <!-- HIGHLIGHTS -->
-        <section class="stats" aria-label="Highlights">
-            <div class="stat"><span class="stat-num">Top 16</span><span class="stat-label">Tether Hackathon with Probable</span></div>
-            <div class="stat"><span class="stat-num">90%</span><span class="stat-label">fewer drawing precision review comments at Linear Automation</span></div>
-            <div class="stat"><span class="stat-num">0.870</span><span class="stat-label">holdout ROC-AUC on the bank churn model</span></div>
-            <div class="stat"><span class="stat-num">3</span><span class="stat-label">hackathon builds shipped in 2026</span></div>
-        </section>
+            <article class="role">
+                <div class="when">Jun 2024 – now<br><span>Toronto, ON</span></div>
+                <div>
+                    <h3>IntegraYouth <span class="title">Automation Developer &amp; Blog Writer</span></h3>
+                    <ul>
+                        <li>Automated monthly outreach and tutor interview emails (400+ messages), with replies matched to incoming messages. Cut the manual work by about 90%.</li>
+                        <li>Published 50+ blog posts on programs and community impact, 1,000+ views.</li>
+                    </ul>
+                </div>
+            </article>
 
-        <!-- EXPERIENCE -->
-        <section id="experience" class="section">
-            <div class="section-head">
-                <p class="kicker">01</p>
-                <h2>Experience</h2>
-            </div>
+            <h2 class="sub">Design teams</h2>
 
-            <ol class="timeline">
-                <li class="job">
-                    <div class="job-meta">
-                        <span class="job-date">Apr 2026 – Aug 2026</span>
-                        <span class="job-loc">Barrie, ON</span>
+            <article class="role">
+                <div class="when">2025<br><span>UWaterloo</span></div>
+                <div>
+                    <h3>Biomechatronics <span class="title">Lower-body exoskeleton</span></h3>
+                    <ul>
+                        <li>Designed the thigh and shin strap mounts. Built 4+ prototypes with 3D-printed fixtures and wear-tested them over repeated walking trials to cut slip and frame interference.</li>
+                        <li>Wrote the strap's PPG + IMU sensor pipeline in C/C++ with filtering and timestamped logging, so the team had clean sessions for PID tuning and gait analysis.</li>
+                    </ul>
+                    <div class="thumbs">
+                        <img src="Assets/biosensor.jpg" alt="Exoskeleton strap sensor prototype" loading="lazy">
+                        <img src="Assets/strap.jpeg" alt="Exoskeleton strap mount" loading="lazy">
                     </div>
-                    <article class="job-card">
-                        <header>
-                            <h3>Linear Automation Inc.</h3>
-                            <p class="role">Engineering Intern</p>
-                        </header>
-                        <ul class="bullets">
-                            <li>Built a Python script that assigns decimal precision across 20+ SolidWorks drawings for Honda based on feature type and internal GD&amp;T standards, cutting precision review comments by <strong>90%</strong>.</li>
-                            <li>Built a Python and SQL tool that checks CAD assembly part lists (300+ parts) against purchasing records, flagging missing parts and quantity mismatches. Verification went from <strong>90 to 15 minutes</strong> per package.</li>
-                            <li>Designed and validated 5+ Honda vehicle frame components in SolidWorks, cutting weight by <strong>30%</strong> through material and design changes while holding 300+ lb load requirements.</li>
-                        </ul>
-                        <details class="more">
-                            <summary>More from this role</summary>
-                            <ul class="bullets">
-                                <li>Converted a 50+ hole manifold from metric to NPT threading over 6+ revisions, resolving hole sizing, wall clearance, and tapered thread engagement depth.</li>
-                                <li>Produced 100+ production drawings for 6 senior engineers with GD&amp;T callouts, tolerances, and STEP file updates.</li>
-                            </ul>
-                            <div class="gallery">
-                                <img src="Assets/linear_main.png" alt="SolidWorks model of a frame component" loading="lazy">
-                                <img src="Assets/linear_2.png" alt="Frame component drawing detail" loading="lazy">
-                            </div>
-                        </details>
-                        <ul class="tags"><li>Python</li><li>SQL</li><li>SolidWorks</li><li>GD&amp;T</li><li>FEA</li></ul>
-                    </article>
-                </li>
+                </div>
+            </article>
 
-                <li class="job">
-                    <div class="job-meta">
-                        <span class="job-date">Jun 2024 – Present</span>
-                        <span class="job-loc">Toronto, ON</span>
+            <article class="role">
+                <div class="when">2025<br><span>UWaterloo</span></div>
+                <div>
+                    <h3>Waterloop <span class="title">Hyperloop pod, mechanical</span></h3>
+                    <ul>
+                        <li>Fit the braking system into the pod's Onshape assembly: mates, alignment, clearances, fastener and hole placement.</li>
+                        <li>Machined aluminum brake clamps and brackets on the mill and lathe, and cut mounting openings in the carbon-fibre panels.</li>
+                    </ul>
+                    <div class="thumbs">
+                        <img src="Assets/pod.jpg" alt="Waterloop hyperloop pod" loading="lazy">
+                        <img src="Assets/Carbonfibre.jpg" alt="Carbon-fibre panel work" loading="lazy">
                     </div>
-                    <article class="job-card">
-                        <header>
-                            <h3>IntegraYouth</h3>
-                            <p class="role">Automation Developer &amp; Blog Writer</p>
-                        </header>
-                        <ul class="bullets">
-                            <li>Automated monthly outreach and tutor interview emails, handling <strong>400+ messages</strong> and cutting manual work by an estimated 90%.</li>
-                            <li>Built automated replies for tutor interview correspondence, matching responses to incoming messages to remove repetitive follow-ups.</li>
-                            <li>Published 50+ blog posts on programs and community impact, reaching 1,000+ views.</li>
-                        </ul>
-                        <ul class="tags"><li>Python</li><li>Automation</li><li>Writing</li><li>Public speaking</li></ul>
-                    </article>
-                </li>
+                </div>
+            </article>
 
-                <li class="job-group-label">Design teams</li>
-
-                <li class="job">
-                    <div class="job-meta">
-                        <span class="job-date">2025</span>
-                        <span class="job-loc">UWaterloo</span>
+            <article class="role">
+                <div class="when">2025<br><span>UWaterloo</span></div>
+                <div>
+                    <h3>Electrium Mobility <span class="title">E-bike conversion, hardware</span></h3>
+                    <ul>
+                        <li>Modeled the battery enclosure and mounts in SolidWorks and iterated 3D-printed mounts until they fit the frame without interference.</li>
+                        <li>Kept the master CAD assembly across SolidWorks, Onshape and Fusion 360, then refinished the frame and helped assemble and wire the bike.</li>
+                    </ul>
+                    <div class="thumbs">
+                        <img src="Assets/cade.jpg" alt="CAD model of the e-bike battery enclosure" loading="lazy">
+                        <img src="Assets/spray.jpg" alt="E-bike frame after refinishing" loading="lazy">
                     </div>
-                    <article class="job-card">
-                        <header>
-                            <h3>Biomechatronics</h3>
-                            <p class="role">Mechatronics Prototyping Engineer · Lower-body exoskeleton</p>
-                        </header>
-                        <ul class="bullets">
-                            <li>Designed thigh and shin strap mounts for a lower-body exoskeleton, evaluating webbing, neoprene, and padding against comfort and load support.</li>
-                            <li>Built 4+ prototypes with 3D-printed fixtures and wear-tested them across 4 contact points over repeated walking trials to reduce slip and frame interference.</li>
-                            <li>Built the strap sensor pipeline (PPG + IMU) with filtering and timestamped logging in C/C++, producing clean sessions for PID tuning and gait analysis.</li>
-                        </ul>
-                        <details class="more">
-                            <summary>Photos</summary>
-                            <div class="gallery">
-                                <img src="Assets/biosensor.jpg" alt="Exoskeleton strap sensor prototype" loading="lazy">
-                                <img src="Assets/strap.jpeg" alt="Exoskeleton strap mount" loading="lazy">
-                            </div>
-                        </details>
-                        <ul class="tags"><li>C/C++</li><li>PPG + IMU</li><li>Embedded</li><li>SolidWorks</li><li>3D printing</li></ul>
-                    </article>
-                </li>
-
-                <li class="job">
-                    <div class="job-meta">
-                        <span class="job-date">2025</span>
-                        <span class="job-loc">UWaterloo</span>
-                    </div>
-                    <article class="job-card">
-                        <header>
-                            <h3>Waterloop</h3>
-                            <p class="role">Mechanical Engineer · Hyperloop pod</p>
-                        </header>
-                        <ul class="bullets">
-                            <li>Integrated the pod braking system into the Onshape assembly, resolving mates, alignment, and clearances so the brake hardware installed without fit issues.</li>
-                            <li>Planned mounting locations, fasteners, and hole placements, and machined aluminum brake clamps and brackets on the mill and lathe.</li>
-                            <li>Cut openings and mounting holes in carbon-fibre panels and 3D-printed enclosure parts to test assembly before final fabrication.</li>
-                        </ul>
-                        <details class="more">
-                            <summary>Photos</summary>
-                            <div class="gallery">
-                                <img src="Assets/Carbonfibre.jpg" alt="Carbon-fibre panel work" loading="lazy">
-                                <img src="Assets/pod.jpg" alt="Waterloop hyperloop pod" loading="lazy">
-                            </div>
-                        </details>
-                        <ul class="tags"><li>Onshape</li><li>Machining</li><li>Carbon fibre</li><li>Tolerancing</li></ul>
-                    </article>
-                </li>
-
-                <li class="job">
-                    <div class="job-meta">
-                        <span class="job-date">2025</span>
-                        <span class="job-loc">UWaterloo</span>
-                    </div>
-                    <article class="job-card">
-                        <header>
-                            <h3>Electrium Mobility</h3>
-                            <p class="role">Hardware Design Engineer · E-bike conversion</p>
-                        </header>
-                        <ul class="bullets">
-                            <li>Modeled the battery enclosure and mount geometry in SolidWorks for interference-free fitment on the frame, iterating 3D-printed mounts for strength and accuracy.</li>
-                            <li>Managed the master CAD assembly across SolidWorks, Onshape, and Fusion 360.</li>
-                            <li>Prepped and refinished the frame, assembled handlebars, brakes, and hubs, and routed cabling with the electrical team.</li>
-                        </ul>
-                        <details class="more">
-                            <summary>Photos</summary>
-                            <div class="gallery">
-                                <img src="Assets/cade.jpg" alt="CAD model of the e-bike battery enclosure" loading="lazy">
-                                <img src="Assets/spray.jpg" alt="E-bike frame after refinishing" loading="lazy">
-                            </div>
-                        </details>
-                        <ul class="tags"><li>SolidWorks</li><li>Fusion 360</li><li>Packaging</li><li>Assembly</li></ul>
-                    </article>
-                </li>
-            </ol>
+                </div>
+            </article>
         </section>
 
         <!-- PROJECTS -->
-        <section id="projects" class="section">
-            <div class="section-head">
-                <p class="kicker">02</p>
-                <h2>Projects</h2>
-            </div>
+        <section id="projects">
+            <h2>Projects</h2>
+            <p class="filter" role="group" aria-label="Filter projects">
+                Show
+                <button data-filter="all" aria-pressed="true">everything</button>
+                <button data-filter="ai" aria-pressed="false">software &amp; AI</button>
+                <button data-filter="quant" aria-pressed="false">quant</button>
+                <button data-filter="data" aria-pressed="false">data &amp; ML</button>
+                <button data-filter="hw" aria-pressed="false">hardware</button>
+            </p>
 
-            <div class="filters" role="group" aria-label="Filter projects by area">
-                <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
-                <button class="chip" data-filter="ai" aria-pressed="false">Software &amp; AI</button>
-                <button class="chip" data-filter="quant" aria-pressed="false">Quant &amp; Finance</button>
-                <button class="chip" data-filter="data" aria-pressed="false">Data &amp; ML</button>
-                <button class="chip" data-filter="hw" aria-pressed="false">Hardware &amp; Controls</button>
-            </div>
+            <article class="project" data-tags="ai">
+                <a class="shot" href="Assets/projects/probable.jpg" target="_blank"><img src="Assets/projects/probable.jpg" alt="Probable's AI judge report: six clips scored on skill, difficulty, aesthetic and placement" loading="lazy"></a>
+                <div class="text">
+                    <h3>Probable</h3>
+                    <p class="meta">May 2026 · Tether Hackathon, top 16</p>
+                    <p>Two players stake testnet USDt on whose football goal is better. A 2B vision model (Qwen3-VL) runs on the laptop through llama.cpp and judges both clips out of 40. No cloud inference.</p>
+                    <p>Scoring each clip separately kept producing ties, so I rebuilt the judge as three passes: describe each clip, locate the shot on a goal grid, then score both head to head in one call. It matched human picks on 74.6% of test pairs.</p>
+                    <p class="stack">Electron · React · Node.js · llama.cpp</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/Probable" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-            <div class="projects" id="project-grid">
+            <article class="project" data-tags="ai">
+                <a class="shot" href="Assets/projects/clearview.jpg" target="_blank"><img src="Assets/projects/clearview.jpg" alt="Clearview order screen with document upload, order terms and escrow panel" loading="lazy"></a>
+                <div class="text">
+                    <h3>Clearview</h3>
+                    <p class="meta">Sep 2026 · MLH Hack the Hill III</p>
+                    <p>Checks what a small business ordered, what arrived, and what the supplier billed. Gemini reads the PO, invoice and delivery photos; the comparison flags price and quantity mismatches. Tested on 200+ images of a local owner's receipts, who estimated it cut their checking time by 80%.</p>
+                    <p>Disputed money sits in a Solana escrow until buyer and supplier agree on a refund, full payment or split. Phantom wallet signing, tested on devnet.</p>
+                    <p class="stack">TypeScript · Node.js · Gemini · Solana</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/clearview" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="ai">
-                    <div class="cover cover-probable" aria-hidden="true">
-                        <span class="cover-num">74.6%</span>
-                        <span class="cover-cap">agreement with human picks</span>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Probable</h3>
-                            <span class="badge">Top 16 · Tether Hackathon</span>
-                        </div>
-                        <p class="project-sub">On-device AI referee for peer-to-peer football wagers · May 2026</p>
-                        <p>Runs a 2B vision language model (Qwen3 VL) fully on device through llama.cpp to judge two goal clips on a 40-point rubric, inside an Electron + React desktop app where two players stake testnet USDt on the verdict. No cloud inference.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Three-pass judging pipeline: describe each clip, locate the shot on a grid, then score both head to head in one call.</li>
-                                <li>Head-to-head scoring fixed the identical scores that separate grading produced, and matched human picks on 74.6% of test pairs.</li>
-                            </ul>
-                        </details>
-                        <ul class="tags"><li>Electron</li><li>React</li><li>Node.js</li><li>llama.cpp</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/Probable" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="ai">
+                <a class="shot" href="Assets/projects/vouch.jpg" target="_blank"><img src="Assets/projects/vouch.jpg" alt="Vouch landing screen: a rental listing with requirements proven in zero knowledge" loading="lazy"></a>
+                <div class="text">
+                    <h3>Vouch</h3>
+                    <p class="meta">Jul 2026 · MLH Midnight Hackathon</p>
+                    <p>A renter proves they earn at least 3x the rent without showing income, ID or pay stubs. The landlord screens on whether you qualify, not who you are, and only the person they pick is revealed.</p>
+                    <p>The circuit is 138 lines of Compact and compiles to a 5.2 MB prover and a 2 KB verifier. A commitment-and-nullifier scheme (the double-spend trick from privacy coins) limits each person to one application per listing with only hashes on chain.</p>
+                    <p class="stack">Compact · Midnight · React · Node.js</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/Vouch" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="ai">
-                    <div class="cover cover-clearview" aria-hidden="true">
-                        <span class="cover-num">~80%</span>
-                        <span class="cover-cap">less manual invoice checking</span>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Clearview</h3>
-                            <span class="badge">MLH Hack the Hill III</span>
-                        </div>
-                        <p class="project-sub">AI invoice auditor with on-chain escrow · Sep 2026</p>
-                        <p>A Gemini-powered backend that reconciles purchase orders, supplier invoices, and delivery photos, flagging price and quantity mismatches. Tested on 200+ images from a local business owner's receipts; the owner estimated an 80% cut in manual checking.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Solana escrow holds disputed funds until buyer and supplier agree on a refund, full payment, or partial split.</li>
-                                <li>Phantom wallet signing, with funding and release tested on Solana devnet.</li>
-                            </ul>
-                        </details>
-                        <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Gemini</li><li>Solana</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/clearview" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="data quant">
+                <a class="shot" href="Assets/projects/worldcup.jpg" target="_blank"><img src="Assets/projects/worldcup.jpg" alt="World Cup card terminal showing a yellow card probability distribution for Brazil vs Argentina" loading="lazy"></a>
+                <div class="text">
+                    <h3>World Cup Yellow Card Predictor</h3>
+                    <p class="meta">Jun 2026</p>
+                    <p>Forecasts the full distribution of yellow cards in a match with a Negative Binomial model on StatsBomb data from 530 World Cup matches, then flags games where its probability beats the bookmaker's implied odds. 10 of 13 flagged calls hit.</p>
+                    <p>The referee mattered more than the teams, so I built referee features (yellows per foul, minute of first card, strictness percentile) from 165 profiles and 1,656 bookings, with Bayesian shrinkage for refs with few games.</p>
+                    <p class="stack">Python · statsmodels · Flask · StatsBomb</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/wc" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="ai">
-                    <div class="cover cover-vouch" aria-hidden="true">
-                        <span class="cover-num">2 KB</span>
-                        <span class="cover-cap">zero-knowledge verifier</span>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Vouch</h3>
-                            <span class="badge">MLH Midnight Hackathon</span>
-                        </div>
-                        <p class="project-sub">Zero-knowledge rental applications · Jul 2026</p>
-                        <p>A zero-knowledge proof (Compact, Midnight blockchain) that lets a renter prove they earn at least 3x the rent without revealing income, ID, or pay stubs, so landlords screen on whether someone qualifies, not who they are.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>138-line circuit that compiles to a 5.2 MB prover and a 2 KB verifier.</li>
-                                <li>Applicants stay anonymous until a landlord picks one. A commitment-and-nullifier scheme caps each person to one application per listing while keeping only hashes on chain.</li>
-                            </ul>
-                        </details>
-                        <ul class="tags"><li>Compact</li><li>Midnight</li><li>React</li><li>Node.js</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/Vouch" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="data">
+                <a class="shot" href="Assets/projects/churn.jpg" target="_blank"><img src="Assets/projects/churn.jpg" alt="Policy cost and precision/recall against offer threshold, default 0.50 versus tuned 0.16" loading="lazy"></a>
+                <div class="text">
+                    <h3>Bank Customer Churn Predictor</h3>
+                    <p class="meta">2026</p>
+                    <p>XGBoost on 10,000 bank customers, 0.870 ROC-AUC on holdout. The interesting part was the cutoff: pricing a missed churner at $500 and an offer at $25 moved the threshold from 0.50 to 0.16, which caught 390 of 407 churners and cut modeled retention cost 31.7% ($63.4K to $43.3K).</p>
+                    <p>Also tested sampling bias: a France-only model missed 6 more churners and cost 6% more than one trained on a same-size representative sample.</p>
+                    <p class="stack">Python · scikit-learn · XGBoost · SHAP</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/Customer-Churn-Predictor" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="data quant">
-                    <div class="cover cover-wc" aria-hidden="true">
-                        <span class="cover-num">10 / 13</span>
-                        <span class="cover-cap">value calls hit</span>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>World Cup Yellow Card Predictor</h3>
-                        </div>
-                        <p class="project-sub">Statistical model vs. bookmaker lines · Jun 2026</p>
-                        <p>A Negative Binomial model fit on StatsBomb data from 530 World Cup matches that forecasts a match's yellow card total and flags games where its probability beats the book's implied odds. Hit 10 of 13 calls (77%).</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Found the referee, not the teams, is the strongest predictor of card count.</li>
-                                <li>Built referee features (yellows per foul, average first card minute, strictness percentile) from 165 profiles and 1,656 timestamped bookings, with Bayesian shrinkage for sparse data.</li>
-                                <li>Lines are priced from the full predicted distribution, not just the mean.</li>
-                            </ul>
-                        </details>
-                        <ul class="tags"><li>Python</li><li>statsmodels</li><li>Flask</li><li>StatsBomb</li></ul>
-                    </div>
-                </article>
+            <article class="project" data-tags="quant ai">
+                <a class="shot" href="Assets/projects/silicon-outlook.jpg" target="_blank"><img src="Assets/projects/silicon-outlook.jpg" alt="NVIDIA revenue guidance range against actual revenue by quarter" loading="lazy"></a>
+                <div class="text">
+                    <h3>Silicon Outlook</h3>
+                    <p class="meta">2026</p>
+                    <p>Compares what NVIDIA, TSMC and ASML guided for next quarter's revenue with what they reported, and links every number to the official release.</p>
+                    <p>Paste an earnings release and Gemini proposes a guidance record with verbatim quotes; Python then checks every field against those quotes, and nothing counts until a person reviews it.</p>
+                    <p class="stack">Python · Streamlit · Gemini · SQLite</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/Silicon-Outlook" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="data">
-                    <div class="cover cover-churn" aria-hidden="true">
-                        <span class="cover-num">−31.7%</span>
-                        <span class="cover-cap">modeled retention cost</span>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Bank Customer Churn Predictor</h3>
-                        </div>
-                        <p class="project-sub">Cost-aware XGBoost classifier · 2026</p>
-                        <p>Ranks at-risk customers at 0.870 holdout ROC-AUC on 10,000 bank records. Tuning the decision threshold to business costs cut modeled retention cost from $63.4K to $43.3K on 2,000 unseen customers, catching 390 of 407 churners.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Leakage-safe pipeline; beat logistic regression and random forest in 5-fold CV (0.863 vs. 0.765 and 0.855).</li>
-                                <li>Threshold tuning caught 79 more churners than the default cutoff and beat offering everyone a retention deal by 13.4%.</li>
-                                <li>Sampling-bias test: a France-only model missed 6 more churners and cost $2.7K (6%) more than one trained on a same-size representative sample.</li>
-                            </ul>
-                        </details>
-                        <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>SHAP</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/Customer-Churn-Predictor" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="quant">
+                <a class="shot" href="Assets/Black_scholes_dashboard.png" target="_blank"><img src="Assets/Black_scholes_dashboard.png" alt="Black-Scholes dashboard with live Greeks" loading="lazy"></a>
+                <div class="text">
+                    <h3>Black-Scholes Options Dashboard</h3>
+                    <p>Prices European calls and puts for AAPL, TSLA, NVDA, AMZN and SPY in C++ with no math libraries; I wrote the normal CDF approximation myself (accurate to 6 decimals). Delta, Gamma, Theta and Vega update every 2 seconds and log to SQLite.</p>
+                    <p class="stack">C++ · JavaScript · Chart.js · SQLite</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/black-scholes" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="quant">
-                    <img class="cover-img" src="Assets/Black_scholes_dashboard.png" alt="Black-Scholes dashboard showing live Greeks">
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Black-Scholes Live Options Dashboard</h3>
-                        </div>
-                        <p class="project-sub">C++ pricing engine with real-time Greeks</p>
-                        <p>Prices European calls and puts for 5 equities (AAPL, TSLA, NVDA, AMZN, SPY) with a custom CND approximation accurate to 6 decimal places and no external math libraries. All 4 Greeks recalculate every 2 seconds and log to SQLite.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Delta, Gamma, Theta, and Vega computed live across 1,800 price ticks per hour.</li>
-                                <li>Normalized two-table SQLite schema storing 100+ timestamped snapshots per session so prices and Greeks are queryable over time.</li>
-                                <li>Chart.js front end for live visualization.</li>
-                            </ul>
-                            <div class="gallery"><img src="Assets/Black_scholes_secondary.png" alt="Greeks history view" loading="lazy"></div>
-                        </details>
-                        <ul class="tags"><li>C++</li><li>JavaScript</li><li>Chart.js</li><li>SQLite</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/black-scholes" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="quant data">
+                <a class="shot" href="Assets/Main_Backtester.png" target="_blank"><img src="Assets/Main_Backtester.png" alt="Crypto backtester dashboard" loading="lazy"></a>
+                <div class="text">
+                    <h3>Crypto Strategy Backtester</h3>
+                    <p>Backtests MA crossover, RSI mean reversion and volume breakout over 3 years of OHLCV data. One strategy had a 58% win rate and still lost money because the losers were bigger than the winners; resizing positions turned it positive.</p>
+                    <p class="stack">Python · pandas · Streamlit · SQLite</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/crypto-backtester" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="quant data">
-                    <img class="cover-img" src="Assets/Main_Backtester.png" alt="Crypto backtester dashboard">
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Algorithmic Crypto Backtester</h3>
-                        </div>
-                        <p class="project-sub">Strategy backtesting and portfolio analytics</p>
-                        <p>Backtests MA Crossover, RSI Mean Reversion, and Volume Breakout over 3 years of OHLCV data. Found a 58% win rate hiding a poor risk/reward ratio, then restructured position sizing until the strategy turned net positive.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Sharpe ratio, max drawdown, win rate, and profit factor on every run.</li>
-                                <li>SQLite trade log with a SQL explorer and a correlation matrix across 10 crypto assets.</li>
-                                <li>Streamlit dashboard with Plotly charts.</li>
-                            </ul>
-                            <div class="gallery"><img src="Assets/Portfolio_analyzer.png" alt="Portfolio analyzer view" loading="lazy"></div>
-                        </details>
-                        <ul class="tags"><li>Python</li><li>pandas</li><li>Streamlit</li><li>SQLite</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/crypto-backtester" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
+            <article class="project" data-tags="hw data">
+                <a class="shot" href="Assets/Sensor_main.png" target="_blank"><img src="Assets/Sensor_main.png" alt="Kalman filter estimate against raw GPS and accelerometer" loading="lazy"></a>
+                <div class="text">
+                    <h3>Kalman Filter Sensor Fusion</h3>
+                    <p>Fuses noisy GPS with an accelerometer to track position and velocity, written from scratch with full covariance propagation at 100 Hz. RMS error fell 93.7%, from 10.9 m to 0.68 m. Started because of the IMU on the exoskeleton.</p>
+                    <p class="stack">Python · NumPy · Matplotlib</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/kalman-filter-sensor-fusion" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
 
-                <article class="project" data-tags="hw data">
-                    <img class="cover-img" src="Assets/Sensor_main.png" alt="Kalman filter estimate against raw GPS and accelerometer">
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>Kalman Filter Sensor Fusion</h3>
-                        </div>
-                        <p class="project-sub">GPS + accelerometer fusion from scratch</p>
-                        <p>Fuses noisy GPS and accelerometer data to estimate position and velocity, cutting RMS error by 93.7% (10.9 m to 0.68 m) over raw GPS. Motivated by the IMU work on the exoskeleton.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Full predict and update steps with covariance matrix propagation, running at 100 Hz over 10 seconds.</li>
-                                <li>GPS modeled as high-noise, low-rate; accelerometer as low-noise, high-rate, matching real sensor behaviour.</li>
-                            </ul>
-                            <div class="gallery"><img src="Assets/sensor_2.png" alt="Kalman filter error plot" loading="lazy"></div>
-                        </details>
-                        <ul class="tags"><li>Python</li><li>NumPy</li><li>Matplotlib</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/kalman-filter-sensor-fusion" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
-
-                <article class="project" data-tags="hw">
-                    <img class="cover-img" src="Assets/PID11.jpg" alt="Speed response to step changes in target velocity">
-                    <div class="project-body">
-                        <div class="project-top">
-                            <h3>E-Bike Speed Control Simulation</h3>
-                        </div>
-                        <p class="project-sub">Discrete PID controller under load</p>
-                        <p>A C++ physics simulation with a discrete PID controller tracking step changes in target speed against aero drag, rolling resistance, and hill disturbances. Built while working on the Electrium e-bike.</p>
-                        <details class="more">
-                            <summary>How it works</summary>
-                            <ul class="bullets">
-                                <li>Throttle limited to 0–1 with integral clamping for anti-windup.</li>
-                                <li>Step setpoints (5 → 15 → 25 m/s) to test overshoot, settling, and stability.</li>
-                                <li>Logged to CSV and plotted velocity, throttle, and efficiency in Python.</li>
-                            </ul>
-                            <div class="gallery"><img src="Assets/PID22.jpg" alt="Throttle output under load disturbance" loading="lazy"></div>
-                        </details>
-                        <ul class="tags"><li>C++</li><li>PID control</li><li>Python</li></ul>
-                        <a class="code-link" href="https://github.com/vibhastallapalli/PID-ControlProject" target="_blank" rel="noopener">View code ↗</a>
-                    </div>
-                </article>
-            </div>
+            <article class="project" data-tags="hw">
+                <a class="shot" href="Assets/PID11.jpg" target="_blank"><img src="Assets/PID11.jpg" alt="E-bike speed response to step changes in target velocity" loading="lazy"></a>
+                <div class="text">
+                    <h3>E-Bike Speed Control</h3>
+                    <p>A C++ physics sim with a discrete PID controller holding speed against drag, rolling resistance and hills, with throttle limits and anti-windup. Built while working on the Electrium bike to see what good speed control actually looks like.</p>
+                    <p class="stack">C++ · PID · Python</p>
+                    <p class="go"><a href="https://github.com/vibhastallapalli/PID-ControlProject" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
         </section>
 
-        <!-- SKILLS -->
-        <section id="skills" class="section">
-            <div class="section-head">
-                <p class="kicker">03</p>
-                <h2>Skills</h2>
-            </div>
-            <div class="skills">
-                <div class="skill-group">
-                    <h3>Languages</h3>
-                    <p>Python, SQL, TypeScript, JavaScript, C++, C, Arduino C++, MATLAB</p>
-                </div>
-                <div class="skill-group">
-                    <h3>ML &amp; Data</h3>
-                    <p>scikit-learn, XGBoost, pandas, NumPy, statsmodels, feature engineering, SQLite, ETL pipelines</p>
-                </div>
-                <div class="skill-group">
-                    <h3>Quant</h3>
-                    <p>Black-Scholes, Greeks, Monte Carlo, Sharpe ratio, backtesting</p>
-                </div>
-                <div class="skill-group">
-                    <h3>Apps &amp; Tools</h3>
-                    <p>React, Node.js, Electron, Flask, Streamlit, Plotly, Chart.js, Playwright, llama.cpp</p>
-                </div>
-                <div class="skill-group">
-                    <h3>Hardware &amp; Mechanical</h3>
-                    <p>SolidWorks, Onshape, Fusion 360, FEA, GD&amp;T, PID control, embedded systems, PPG/IMU sensors, machining</p>
-                </div>
-                <div class="skill-group">
-                    <h3>Education</h3>
-                    <p>BASc Nanotechnology Engineering, University of Waterloo · Sep 2025 – Present</p>
-                </div>
-            </div>
-        </section>
+        <!-- RESUME + SKILLS -->
+        <section id="resume">
+            <h2>Resume</h2>
+            <p>I keep a different one per kind of role:</p>
+            <ul class="resumes">
+                <li><a href="Assets/Resume_Vibhas_Tallapalli_Data.pdf" target="_blank" rel="noopener">Data &amp; ML</a> <span>churn model, World Cup model, Clearview, Probable</span></li>
+                <li><a href="Assets/Resume_Vibhas_Tallapalli_Software.pdf" target="_blank" rel="noopener">Software &amp; AI</a> <span>Clearview, Probable, World Cup model, Vouch</span></li>
+                <li><a href="Assets/Resume_mech.pdf" target="_blank" rel="noopener">Mechanical &amp; embedded</a> <span>Linear Automation, design teams, hardware</span></li>
+            </ul>
 
-        <!-- RESUME -->
-        <section id="resume" class="section">
-            <div class="section-head">
-                <p class="kicker">04</p>
-                <h2>Resumes</h2>
-            </div>
-            <p class="section-intro">Pick the one closest to the role.</p>
-            <div class="resumes">
-                <a class="resume-card" href="Assets/Resume_Vibhas_Tallapalli_Data.pdf" target="_blank" rel="noopener">
-                    <span class="resume-title">Data &amp; ML</span>
-                    <span class="resume-desc">Churn predictor, World Cup model, Clearview, Probable</span>
-                    <span class="resume-open">Open PDF ↗</span>
-                </a>
-                <a class="resume-card" href="Assets/Resume_Vibhas_Tallapalli_Software.pdf" target="_blank" rel="noopener">
-                    <span class="resume-title">Software &amp; AI</span>
-                    <span class="resume-desc">Clearview, Probable, World Cup model, Vouch</span>
-                    <span class="resume-open">Open PDF ↗</span>
-                </a>
-                <a class="resume-card" href="Assets/Resume_mech.pdf" target="_blank" rel="noopener">
-                    <span class="resume-title">Mechanical &amp; Embedded</span>
-                    <span class="resume-desc">Linear Automation, design teams, hardware projects</span>
-                    <span class="resume-open">Open PDF ↗</span>
-                </a>
-            </div>
+            <dl class="skills">
+                <dt>Languages</dt><dd>Python, SQL, TypeScript, JavaScript, C++, C, MATLAB</dd>
+                <dt>ML &amp; data</dt><dd>scikit-learn, XGBoost, statsmodels, pandas, NumPy, SQLite</dd>
+                <dt>Quant</dt><dd>Black-Scholes and Greeks, Monte Carlo, Sharpe, backtesting</dd>
+                <dt>Apps</dt><dd>React, Node.js, Electron, Flask, Streamlit, llama.cpp</dd>
+                <dt>Mechanical</dt><dd>SolidWorks, Onshape, Fusion 360, FEA, GD&amp;T, machining, PPG/IMU sensors</dd>
+            </dl>
         </section>
     </main>
 
-    <footer class="footer">
-        <p>Vibhas Tallapalli · <a href="mailto:vtallapa@uwaterloo.ca">vtallapa@uwaterloo.ca</a> · <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <footer>
+        <p><a href="mailto:vtallapa@uwaterloo.ca">vtallapa@uwaterloo.ca</a> · <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn</a></p>
     </footer>
 
     <script>
         (function () {
-            const chips = document.querySelectorAll('.chip');
-            const cards = document.querySelectorAll('.project');
-            chips.forEach(chip => chip.addEventListener('click', () => {
-                const f = chip.dataset.filter;
-                chips.forEach(c => {
-                    const on = c === chip;
-                    c.classList.toggle('is-active', on);
-                    c.setAttribute('aria-pressed', on);
-                });
-                cards.forEach(card => {
-                    const show = f === 'all' || card.dataset.tags.split(' ').includes(f);
-                    card.hidden = !show;
-                });
-                if (history.replaceState) history.replaceState(null, '', f === 'all' ? '#projects' : '#projects?' + f);
+            const buttons = document.querySelectorAll('.filter button');
+            const projects = document.querySelectorAll('.project');
+            function apply(f) {
+                buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === f));
+                projects.forEach(p => { p.hidden = !(f === 'all' || p.dataset.tags.split(' ').includes(f)); });
+            }
+            buttons.forEach(b => b.addEventListener('click', () => {
+                apply(b.dataset.filter);
+                if (history.replaceState) history.replaceState(null, '', b.dataset.filter === 'all' ? '#projects' : '#projects?' + b.dataset.filter);
             }));
-            // Allow deep links like /#projects?quant for track-specific applications
+            // Deep links like /#projects?quant open a filtered list
             const m = location.hash.match(/^#projects\?(\w+)/);
-            if (m) {
-                const target = document.querySelector('.chip[data-filter="' + m[1] + '"]');
-                if (target) { target.click(); document.getElementById('projects').scrollIntoView(); }
+            if (m && document.querySelector('.filter button[data-filter="' + m[1] + '"]')) {
+                apply(m[1]);
+                document.getElementById('projects').scrollIntoView();
             }
         })();
     </script>
