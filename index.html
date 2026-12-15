@@ -4,586 +4,517 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Vibhas Tallapalli, Engineering student at Waterloo. Quantitative finance, systems design, and automation.">
-    <title>Vibhas Tallapalli | Engineering &amp; Finance</title>
+    <title>Vibhas Tallapalli | Engineering, Software &amp; Quant</title>
+    <meta name="description" content="Vibhas Tallapalli, Nanotechnology Engineering at the University of Waterloo. On-device AI, zero-knowledge apps, ML models, options pricing, and mechanical design. Seeking Summer 2027 co-op.">
+    <meta property="og:title" content="Vibhas Tallapalli | Engineering, Software &amp; Quant">
+    <meta property="og:description" content="Waterloo engineering student building AI apps, quant tools, ML models, and hardware.">
+    <meta property="og:image" content="https://vibhastallapalli.github.io/Assets/headshot_web.jpg">
+    <link rel="icon" href="Assets/loo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.10/smoothscroll.min.js"></script>
-    <script>document.documentElement.style.scrollBehavior = 'smooth';</script>
-
-    <style>
-        :root {
-            --bg-dark: #1a1a1a;
-            --bg-card: #252525;
-            --gold: #E4B429;
-            --text-main: #f5f5f5;
-            --text-muted: #cdcdcd;
-            --text-dim: #999999;
-            --section-padding: 2rem 1.5rem;
-            --max-width: 1100px;
-            --radius: 8px;
-            --shadow: 0 4px 12px rgba(0,0,0,0.3);
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-dark);
-            color: var(--text-main);
-            line-height: 1.4;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        a { text-decoration: none; color: inherit; transition: opacity 0.2s; }
-        a:hover { opacity: 0.8; }
-        a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-        .skip-link { position: fixed; top: 0; left: 1rem; z-index: 1001; padding: 0.75rem 1rem; background: var(--gold); color: #000; font-weight: 700; transform: translateY(-120%); }
-        .skip-link:focus { transform: translateY(0); }
-        img { display: block; max-width: 100%; height: auto; border-radius: var(--radius); }
-
-        h1, h2, h3 { font-weight: 700; line-height: 1.1; color: #fff; }
-        h1 { font-size: 2.5rem; letter-spacing: -0.02em; margin-bottom: 1rem; }
-        h2 { font-size: 1.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid #333; padding-bottom: 0.5rem; display: inline-block; }
-
-        .gold { color: var(--gold); }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0.85rem 1.5rem;
-            font-weight: 600;
-            border-radius: 6px;
-            font-size: 1rem;
-            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-            border: none;
-            cursor: pointer;
-            outline: none;
-            text-decoration: none;
-        }
-        .btn-primary { background: var(--gold); color: #000; }
-        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 0 12px rgba(128,128,128,0.6); filter: brightness(1.05); }
-        .btn-secondary { background: var(--bg-card); border: 1px solid #333; color: #fff; }
-        .btn-secondary:hover { transform: translateY(-3px); box-shadow: 0 0 12px var(--gold); border-color: var(--gold); }
-
-        .container { max-width: var(--max-width); margin: 0 auto; width: 100%; }
-        section { padding: var(--section-padding); }
-        section[id] { scroll-margin-top: 6rem; }
-
-        /* Navbar */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(26,26,26,0.95);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid #333;
-            padding: 1.2rem 2rem;
-        }
-        .nav-content {
-            max-width: var(--max-width);
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .brand { font-weight: 700; font-size: 1.1rem; }
-        .nav-links { display: flex; gap: 2rem; font-size: 0.9rem; font-weight: 500; align-items: center; }
-        .nav-links a { color: var(--text-muted); }
-        .nav-links a:hover { color: var(--gold); opacity: 1; }
-        .github-icon { display: flex; align-items: center; color: var(--text-muted); }
-        .github-icon:hover { color: var(--gold); opacity: 1; }
-
-        /* Hero */
-        .hero { min-height: 75vh; display: flex; align-items: center; }
-        .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; }
-        .hero-subtitle { font-size: 1.25rem; margin: 1.5rem 0; font-weight: 600; display: flex; align-items: center; gap: 12px; }
-        .hero-uw-logo { height: 48px; width: auto; object-fit: contain; }
-        .hero-focus { font-size: 1.3rem; color: var(--text-main); margin-bottom: 1.5rem; font-weight: 500; opacity: 0.95; }
-        .hero-desc { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 540px; line-height: 1.7; }
-        .hero-btns {
-            display: grid;
-            grid-template-columns: repeat(2, auto);
-            gap: 1rem;
-            width: fit-content;
-            justify-items: center;
-        }
-        .hero-btns .btn { width: 100%; min-width: 160px; }
-        .hero-btns .btn:last-child { grid-column: 1 / -1; justify-self: center; width: auto; min-width: 160px; color: var(--gold); }
-        .hero-img { width: 100%; max-width: 320px; margin: 0 auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
-
-        /* About */
-        .about-section { background: #202020; }
-        .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
-        .skill-row { margin-bottom: 0.75rem; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
-        .skill-cat { font-weight: 700; color: var(--gold); display: block; margin-bottom: 0.2rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
-        .skill-list { color: var(--text-muted); font-size: 0.9rem; }
-        .about-feature-img { width: 100%; height: 100%; min-height: 350px; object-fit: cover; border-radius: var(--radius); display: block; }
-
-        /* Experience strips */
-        .exp-strip {
-            display: flex;
-            align-items: stretch;
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            overflow: hidden;
-            margin-bottom: 1rem;
-            box-shadow: var(--shadow);
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-            position: relative;
-            height: 175px;
-        }
-        .exp-strip::before {
-            content: '';
-            position: absolute;
-            left: 0; top: 0; bottom: 0;
-            width: 3px;
-            background: var(--gold);
-            z-index: 1;
-        }
-        .exp-strip:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.45); }
-        .exp-strip-img-wrap {
-            position: relative;
-            width: 200px;
-            flex-shrink: 0;
-            overflow: hidden;
-        }
-        .exp-strip-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 0;
-            display: block;
-            transition: transform 0.4s ease;
-        }
-        .exp-strip:hover .exp-strip-img { transform: scale(1.06); }
-        .exp-strip-img-wrap::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to right, transparent 55%, var(--bg-card) 100%);
-        }
-        .exp-strip-content {
-            flex: 1;
-            padding: 1.2rem 1.5rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            gap: 0.45rem;
-            overflow: hidden;
-        }
-        .exp-strip-top { display: flex; justify-content: space-between; align-items: flex-start; }
-        .exp-strip-company { font-size: 1.1rem; font-weight: 700; color: #fff; }
-        .exp-strip-role { font-size: 0.87rem; color: var(--gold); font-weight: 500; margin-top: 0.1rem; }
-        .exp-strip-date { font-size: 0.78rem; color: var(--text-dim); white-space: nowrap; padding-top: 0.15rem; }
-        .exp-strip-bullets { list-style: none; margin-top: 0.3rem; }
-        .exp-strip-bullets li { position: relative; padding-left: 1.2rem; font-size: 0.87rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.2rem; }
-        .exp-strip-bullets li::before { content: "▹"; position: absolute; left: 0; color: var(--gold); font-size: 0.8rem; top: 0.05rem; }
-
-        /* Logo variant for non-photo strips */
-        .exp-strip-logo-wrap {
-            width: 200px;
-            flex-shrink: 0;
-            background: #1e1e1e;
-            border-right: 1px solid #333;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 1.5rem;
-            overflow: hidden;
-        }
-        .exp-strip-logo { width: 130px; height: auto; object-fit: contain; border-radius: 0; display: block; transition: transform 0.4s ease; }
-        .exp-strip:hover .exp-strip-logo { transform: scale(1.06); }
-
-        /* Projects grid */
-        .all-projects-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-        .proj-grid-card {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .proj-grid-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
-        .proj-grid-img { width: 100%; height: 160px; object-fit: cover; border-bottom: 1px solid #333; border-radius: 0; display: block; }
-        .proj-grid-content { padding: 1.25rem; display: flex; flex-direction: column; flex-grow: 1; }
-        .proj-grid-title { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem; }
-        .proj-grid-desc { font-size: 0.87rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem; flex-grow: 1; }
-        .proj-grid-skills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
-        .proj-grid-pill { background: rgba(228,180,41,0.1); border: 1px solid rgba(228,180,41,0.3); color: var(--gold); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.77rem; font-weight: 500; }
-        .proj-grid-link { align-self: flex-start; background: transparent; border: 1px solid #444; color: #fff; padding: 0.45rem 0.9rem; border-radius: 4px; font-size: 0.82rem; transition: all 0.2s; }
-        .proj-grid-link:hover { border-color: var(--gold); color: var(--gold); opacity: 1; }
-
-        /* Section spacing */
-        .section-pad { padding-top: 3rem; padding-bottom: 3rem; }
-
-        /* Resume Modal */
-        .resume-modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.78); z-index: 1000; align-items: center; justify-content: center; }
-        .resume-modal-backdrop.active { display: flex; }
-        .resume-modal-box { position: relative; width: 85vw; height: 95vh; background: #1a1a1a; border: 1px solid var(--gold); border-radius: var(--radius); overflow: hidden; box-shadow: 0 0 40px rgba(228,180,41,0.15); }
-        .resume-modal-close { position: absolute; top: 0.6rem; right: 0.6rem; background: rgba(26,26,26,0.9); border: 1px solid var(--gold); color: var(--gold); font-size: 1.1rem; width: 2rem; height: 2rem; border-radius: 4px; cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center; transition: background 0.2s, color 0.2s; }
-        .resume-modal-close:hover { background: var(--gold); color: #000; }
-        .resume-modal-iframe { width: 100%; height: 100%; border: none; display: block; }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto !important; }
-            *, *::before, *::after { animation: none !important; transition: none !important; }
-        }
-
-        /* Mobile */
-        @media (max-width: 768px) {
-            .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-            .hero { text-align: center; padding-top: 1rem; }
-            .hero-btns { display: flex; flex-direction: column; width: 100%; }
-            .hero-btns .btn { width: 100%; }
-            .hero-img { order: 0; margin-bottom: 1.5rem; height: 250px; }
-            .hero-content { order: 1; }
-            h1 { font-size: 2rem; }
-            .nav-links { gap: 1rem; font-size: 0.8rem; flex-wrap: wrap; justify-content: center; }
-            .nav-content { flex-direction: column; gap: 1rem; align-items: center; }
-            .all-projects-grid { grid-template-columns: 1fr; }
-            .exp-strip-img-wrap { width: 110px; }
-            .resume-modal-box { width: 100vw; height: 100dvh; border-radius: 0; border: none; }
-            .resume-modal-close { position: fixed; top: calc(0.6rem + env(safe-area-inset-top)); right: 0.75rem; z-index: 10000; width: 2.2rem; height: 2.2rem; font-size: 1.1rem; }
-        }
-
-        @media (min-width: 769px) and (max-width: 1024px) {
-            .all-projects-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <!-- Navbar -->
-    <nav aria-label="Primary navigation">
-        <div class="nav-content">
-            <a class="brand" href="#main-content" aria-label="Vibhas Tallapalli, back to top">Vibhas Tallapalli</a>
-            <div class="nav-links">
-                <a href="#experiences">Experiences</a>
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#top" class="brand">Vibhas Tallapalli</a>
+            <nav aria-label="Primary">
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
-                <a href="#" onclick="openResumeModal(); return false;">View Resume</a>
-                <a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">LinkedIn</a>
-                <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener noreferrer" class="github-icon" title="GitHub" aria-label="GitHub profile">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                    </svg>
+                <a href="#skills">Skills</a>
+                <a href="#resume" class="nav-cta">Resume</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="hero-text">
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 co-op · May to August</p>
+                <h1>Vibhas Tallapalli</h1>
+                <p class="lead">Nanotechnology Engineering at the University of Waterloo. I build things that run on real data and real hardware: on-device AI, zero-knowledge apps, ML models, options pricing engines, and vehicle frame parts for Honda.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">See projects</a>
+                    <a href="#resume" class="btn">Resumes</a>
+                    <a href="mailto:vtallapa@uwaterloo.ca" class="btn btn-ghost">vtallapa@uwaterloo.ca</a>
+                </div>
+                <ul class="socials">
+                    <li><a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub ↗</a></li>
+                    <li><a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+                </ul>
+            </div>
+            <div class="hero-photo">
+                <img src="Assets/headshot_web.jpg" alt="Portrait of Vibhas Tallapalli" width="597" height="800">
+            </div>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="stats" aria-label="Highlights">
+            <div class="stat"><span class="stat-num">Top 16</span><span class="stat-label">Tether Hackathon with Probable</span></div>
+            <div class="stat"><span class="stat-num">90%</span><span class="stat-label">fewer drawing precision review comments at Linear Automation</span></div>
+            <div class="stat"><span class="stat-num">0.870</span><span class="stat-label">holdout ROC-AUC on the bank churn model</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">hackathon builds shipped in 2026</span></div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section">
+            <div class="section-head">
+                <p class="kicker">01</p>
+                <h2>Experience</h2>
+            </div>
+
+            <ol class="timeline">
+                <li class="job">
+                    <div class="job-meta">
+                        <span class="job-date">Apr 2026 – Aug 2026</span>
+                        <span class="job-loc">Barrie, ON</span>
+                    </div>
+                    <article class="job-card">
+                        <header>
+                            <h3>Linear Automation Inc.</h3>
+                            <p class="role">Engineering Intern</p>
+                        </header>
+                        <ul class="bullets">
+                            <li>Built a Python script that assigns decimal precision across 20+ SolidWorks drawings for Honda based on feature type and internal GD&amp;T standards, cutting precision review comments by <strong>90%</strong>.</li>
+                            <li>Built a Python and SQL tool that checks CAD assembly part lists (300+ parts) against purchasing records, flagging missing parts and quantity mismatches. Verification went from <strong>90 to 15 minutes</strong> per package.</li>
+                            <li>Designed and validated 5+ Honda vehicle frame components in SolidWorks, cutting weight by <strong>30%</strong> through material and design changes while holding 300+ lb load requirements.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>More from this role</summary>
+                            <ul class="bullets">
+                                <li>Converted a 50+ hole manifold from metric to NPT threading over 6+ revisions, resolving hole sizing, wall clearance, and tapered thread engagement depth.</li>
+                                <li>Produced 100+ production drawings for 6 senior engineers with GD&amp;T callouts, tolerances, and STEP file updates.</li>
+                            </ul>
+                            <div class="gallery">
+                                <img src="Assets/linear_main.png" alt="SolidWorks model of a frame component" loading="lazy">
+                                <img src="Assets/linear_2.png" alt="Frame component drawing detail" loading="lazy">
+                            </div>
+                        </details>
+                        <ul class="tags"><li>Python</li><li>SQL</li><li>SolidWorks</li><li>GD&amp;T</li><li>FEA</li></ul>
+                    </article>
+                </li>
+
+                <li class="job">
+                    <div class="job-meta">
+                        <span class="job-date">Jun 2024 – Present</span>
+                        <span class="job-loc">Toronto, ON</span>
+                    </div>
+                    <article class="job-card">
+                        <header>
+                            <h3>IntegraYouth</h3>
+                            <p class="role">Automation Developer &amp; Blog Writer</p>
+                        </header>
+                        <ul class="bullets">
+                            <li>Automated monthly outreach and tutor interview emails, handling <strong>400+ messages</strong> and cutting manual work by an estimated 90%.</li>
+                            <li>Built automated replies for tutor interview correspondence, matching responses to incoming messages to remove repetitive follow-ups.</li>
+                            <li>Published 50+ blog posts on programs and community impact, reaching 1,000+ views.</li>
+                        </ul>
+                        <ul class="tags"><li>Python</li><li>Automation</li><li>Writing</li><li>Public speaking</li></ul>
+                    </article>
+                </li>
+
+                <li class="job-group-label">Design teams</li>
+
+                <li class="job">
+                    <div class="job-meta">
+                        <span class="job-date">2025</span>
+                        <span class="job-loc">UWaterloo</span>
+                    </div>
+                    <article class="job-card">
+                        <header>
+                            <h3>Biomechatronics</h3>
+                            <p class="role">Mechatronics Prototyping Engineer · Lower-body exoskeleton</p>
+                        </header>
+                        <ul class="bullets">
+                            <li>Designed thigh and shin strap mounts for a lower-body exoskeleton, evaluating webbing, neoprene, and padding against comfort and load support.</li>
+                            <li>Built 4+ prototypes with 3D-printed fixtures and wear-tested them across 4 contact points over repeated walking trials to reduce slip and frame interference.</li>
+                            <li>Built the strap sensor pipeline (PPG + IMU) with filtering and timestamped logging in C/C++, producing clean sessions for PID tuning and gait analysis.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>Photos</summary>
+                            <div class="gallery">
+                                <img src="Assets/biosensor.jpg" alt="Exoskeleton strap sensor prototype" loading="lazy">
+                                <img src="Assets/strap.jpeg" alt="Exoskeleton strap mount" loading="lazy">
+                            </div>
+                        </details>
+                        <ul class="tags"><li>C/C++</li><li>PPG + IMU</li><li>Embedded</li><li>SolidWorks</li><li>3D printing</li></ul>
+                    </article>
+                </li>
+
+                <li class="job">
+                    <div class="job-meta">
+                        <span class="job-date">2025</span>
+                        <span class="job-loc">UWaterloo</span>
+                    </div>
+                    <article class="job-card">
+                        <header>
+                            <h3>Waterloop</h3>
+                            <p class="role">Mechanical Engineer · Hyperloop pod</p>
+                        </header>
+                        <ul class="bullets">
+                            <li>Integrated the pod braking system into the Onshape assembly, resolving mates, alignment, and clearances so the brake hardware installed without fit issues.</li>
+                            <li>Planned mounting locations, fasteners, and hole placements, and machined aluminum brake clamps and brackets on the mill and lathe.</li>
+                            <li>Cut openings and mounting holes in carbon-fibre panels and 3D-printed enclosure parts to test assembly before final fabrication.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>Photos</summary>
+                            <div class="gallery">
+                                <img src="Assets/Carbonfibre.jpg" alt="Carbon-fibre panel work" loading="lazy">
+                                <img src="Assets/pod.jpg" alt="Waterloop hyperloop pod" loading="lazy">
+                            </div>
+                        </details>
+                        <ul class="tags"><li>Onshape</li><li>Machining</li><li>Carbon fibre</li><li>Tolerancing</li></ul>
+                    </article>
+                </li>
+
+                <li class="job">
+                    <div class="job-meta">
+                        <span class="job-date">2025</span>
+                        <span class="job-loc">UWaterloo</span>
+                    </div>
+                    <article class="job-card">
+                        <header>
+                            <h3>Electrium Mobility</h3>
+                            <p class="role">Hardware Design Engineer · E-bike conversion</p>
+                        </header>
+                        <ul class="bullets">
+                            <li>Modeled the battery enclosure and mount geometry in SolidWorks for interference-free fitment on the frame, iterating 3D-printed mounts for strength and accuracy.</li>
+                            <li>Managed the master CAD assembly across SolidWorks, Onshape, and Fusion 360.</li>
+                            <li>Prepped and refinished the frame, assembled handlebars, brakes, and hubs, and routed cabling with the electrical team.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>Photos</summary>
+                            <div class="gallery">
+                                <img src="Assets/cade.jpg" alt="CAD model of the e-bike battery enclosure" loading="lazy">
+                                <img src="Assets/spray.jpg" alt="E-bike frame after refinishing" loading="lazy">
+                            </div>
+                        </details>
+                        <ul class="tags"><li>SolidWorks</li><li>Fusion 360</li><li>Packaging</li><li>Assembly</li></ul>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section-head">
+                <p class="kicker">02</p>
+                <h2>Projects</h2>
+            </div>
+
+            <div class="filters" role="group" aria-label="Filter projects by area">
+                <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+                <button class="chip" data-filter="ai" aria-pressed="false">Software &amp; AI</button>
+                <button class="chip" data-filter="quant" aria-pressed="false">Quant &amp; Finance</button>
+                <button class="chip" data-filter="data" aria-pressed="false">Data &amp; ML</button>
+                <button class="chip" data-filter="hw" aria-pressed="false">Hardware &amp; Controls</button>
+            </div>
+
+            <div class="projects" id="project-grid">
+
+                <article class="project" data-tags="ai">
+                    <div class="cover cover-probable" aria-hidden="true">
+                        <span class="cover-num">74.6%</span>
+                        <span class="cover-cap">agreement with human picks</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Probable</h3>
+                            <span class="badge">Top 16 · Tether Hackathon</span>
+                        </div>
+                        <p class="project-sub">On-device AI referee for peer-to-peer football wagers · May 2026</p>
+                        <p>Runs a 2B vision language model (Qwen3 VL) fully on device through llama.cpp to judge two goal clips on a 40-point rubric, inside an Electron + React desktop app where two players stake testnet USDt on the verdict. No cloud inference.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Three-pass judging pipeline: describe each clip, locate the shot on a grid, then score both head to head in one call.</li>
+                                <li>Head-to-head scoring fixed the identical scores that separate grading produced, and matched human picks on 74.6% of test pairs.</li>
+                            </ul>
+                        </details>
+                        <ul class="tags"><li>Electron</li><li>React</li><li>Node.js</li><li>llama.cpp</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/Probable" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="ai">
+                    <div class="cover cover-clearview" aria-hidden="true">
+                        <span class="cover-num">~80%</span>
+                        <span class="cover-cap">less manual invoice checking</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Clearview</h3>
+                            <span class="badge">MLH Hack the Hill III</span>
+                        </div>
+                        <p class="project-sub">AI invoice auditor with on-chain escrow · Sep 2026</p>
+                        <p>A Gemini-powered backend that reconciles purchase orders, supplier invoices, and delivery photos, flagging price and quantity mismatches. Tested on 200+ images from a local business owner's receipts; the owner estimated an 80% cut in manual checking.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Solana escrow holds disputed funds until buyer and supplier agree on a refund, full payment, or partial split.</li>
+                                <li>Phantom wallet signing, with funding and release tested on Solana devnet.</li>
+                            </ul>
+                        </details>
+                        <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Gemini</li><li>Solana</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/clearview" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="ai">
+                    <div class="cover cover-vouch" aria-hidden="true">
+                        <span class="cover-num">2 KB</span>
+                        <span class="cover-cap">zero-knowledge verifier</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Vouch</h3>
+                            <span class="badge">MLH Midnight Hackathon</span>
+                        </div>
+                        <p class="project-sub">Zero-knowledge rental applications · Jul 2026</p>
+                        <p>A zero-knowledge proof (Compact, Midnight blockchain) that lets a renter prove they earn at least 3x the rent without revealing income, ID, or pay stubs, so landlords screen on whether someone qualifies, not who they are.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>138-line circuit that compiles to a 5.2 MB prover and a 2 KB verifier.</li>
+                                <li>Applicants stay anonymous until a landlord picks one. A commitment-and-nullifier scheme caps each person to one application per listing while keeping only hashes on chain.</li>
+                            </ul>
+                        </details>
+                        <ul class="tags"><li>Compact</li><li>Midnight</li><li>React</li><li>Node.js</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/Vouch" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="data quant">
+                    <div class="cover cover-wc" aria-hidden="true">
+                        <span class="cover-num">10 / 13</span>
+                        <span class="cover-cap">value calls hit</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>World Cup Yellow Card Predictor</h3>
+                        </div>
+                        <p class="project-sub">Statistical model vs. bookmaker lines · Jun 2026</p>
+                        <p>A Negative Binomial model fit on StatsBomb data from 530 World Cup matches that forecasts a match's yellow card total and flags games where its probability beats the book's implied odds. Hit 10 of 13 calls (77%).</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Found the referee, not the teams, is the strongest predictor of card count.</li>
+                                <li>Built referee features (yellows per foul, average first card minute, strictness percentile) from 165 profiles and 1,656 timestamped bookings, with Bayesian shrinkage for sparse data.</li>
+                                <li>Lines are priced from the full predicted distribution, not just the mean.</li>
+                            </ul>
+                        </details>
+                        <ul class="tags"><li>Python</li><li>statsmodels</li><li>Flask</li><li>StatsBomb</li></ul>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="data">
+                    <div class="cover cover-churn" aria-hidden="true">
+                        <span class="cover-num">−31.7%</span>
+                        <span class="cover-cap">modeled retention cost</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Bank Customer Churn Predictor</h3>
+                        </div>
+                        <p class="project-sub">Cost-aware XGBoost classifier · 2026</p>
+                        <p>Ranks at-risk customers at 0.870 holdout ROC-AUC on 10,000 bank records. Tuning the decision threshold to business costs cut modeled retention cost from $63.4K to $43.3K on 2,000 unseen customers, catching 390 of 407 churners.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Leakage-safe pipeline; beat logistic regression and random forest in 5-fold CV (0.863 vs. 0.765 and 0.855).</li>
+                                <li>Threshold tuning caught 79 more churners than the default cutoff and beat offering everyone a retention deal by 13.4%.</li>
+                                <li>Sampling-bias test: a France-only model missed 6 more churners and cost $2.7K (6%) more than one trained on a same-size representative sample.</li>
+                            </ul>
+                        </details>
+                        <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>SHAP</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/Customer-Churn-Predictor" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="quant">
+                    <img class="cover-img" src="Assets/Black_scholes_dashboard.png" alt="Black-Scholes dashboard showing live Greeks">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Black-Scholes Live Options Dashboard</h3>
+                        </div>
+                        <p class="project-sub">C++ pricing engine with real-time Greeks</p>
+                        <p>Prices European calls and puts for 5 equities (AAPL, TSLA, NVDA, AMZN, SPY) with a custom CND approximation accurate to 6 decimal places and no external math libraries. All 4 Greeks recalculate every 2 seconds and log to SQLite.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Delta, Gamma, Theta, and Vega computed live across 1,800 price ticks per hour.</li>
+                                <li>Normalized two-table SQLite schema storing 100+ timestamped snapshots per session so prices and Greeks are queryable over time.</li>
+                                <li>Chart.js front end for live visualization.</li>
+                            </ul>
+                            <div class="gallery"><img src="Assets/Black_scholes_secondary.png" alt="Greeks history view" loading="lazy"></div>
+                        </details>
+                        <ul class="tags"><li>C++</li><li>JavaScript</li><li>Chart.js</li><li>SQLite</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/black-scholes" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="quant data">
+                    <img class="cover-img" src="Assets/Main_Backtester.png" alt="Crypto backtester dashboard">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Algorithmic Crypto Backtester</h3>
+                        </div>
+                        <p class="project-sub">Strategy backtesting and portfolio analytics</p>
+                        <p>Backtests MA Crossover, RSI Mean Reversion, and Volume Breakout over 3 years of OHLCV data. Found a 58% win rate hiding a poor risk/reward ratio, then restructured position sizing until the strategy turned net positive.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Sharpe ratio, max drawdown, win rate, and profit factor on every run.</li>
+                                <li>SQLite trade log with a SQL explorer and a correlation matrix across 10 crypto assets.</li>
+                                <li>Streamlit dashboard with Plotly charts.</li>
+                            </ul>
+                            <div class="gallery"><img src="Assets/Portfolio_analyzer.png" alt="Portfolio analyzer view" loading="lazy"></div>
+                        </details>
+                        <ul class="tags"><li>Python</li><li>pandas</li><li>Streamlit</li><li>SQLite</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/crypto-backtester" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="hw data">
+                    <img class="cover-img" src="Assets/Sensor_main.png" alt="Kalman filter estimate against raw GPS and accelerometer">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Kalman Filter Sensor Fusion</h3>
+                        </div>
+                        <p class="project-sub">GPS + accelerometer fusion from scratch</p>
+                        <p>Fuses noisy GPS and accelerometer data to estimate position and velocity, cutting RMS error by 93.7% (10.9 m to 0.68 m) over raw GPS. Motivated by the IMU work on the exoskeleton.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Full predict and update steps with covariance matrix propagation, running at 100 Hz over 10 seconds.</li>
+                                <li>GPS modeled as high-noise, low-rate; accelerometer as low-noise, high-rate, matching real sensor behaviour.</li>
+                            </ul>
+                            <div class="gallery"><img src="Assets/sensor_2.png" alt="Kalman filter error plot" loading="lazy"></div>
+                        </details>
+                        <ul class="tags"><li>Python</li><li>NumPy</li><li>Matplotlib</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/kalman-filter-sensor-fusion" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+
+                <article class="project" data-tags="hw">
+                    <img class="cover-img" src="Assets/PID11.jpg" alt="Speed response to step changes in target velocity">
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>E-Bike Speed Control Simulation</h3>
+                        </div>
+                        <p class="project-sub">Discrete PID controller under load</p>
+                        <p>A C++ physics simulation with a discrete PID controller tracking step changes in target speed against aero drag, rolling resistance, and hill disturbances. Built while working on the Electrium e-bike.</p>
+                        <details class="more">
+                            <summary>How it works</summary>
+                            <ul class="bullets">
+                                <li>Throttle limited to 0–1 with integral clamping for anti-windup.</li>
+                                <li>Step setpoints (5 → 15 → 25 m/s) to test overshoot, settling, and stability.</li>
+                                <li>Logged to CSV and plotted velocity, throttle, and efficiency in Python.</li>
+                            </ul>
+                            <div class="gallery"><img src="Assets/PID22.jpg" alt="Throttle output under load disturbance" loading="lazy"></div>
+                        </details>
+                        <ul class="tags"><li>C++</li><li>PID control</li><li>Python</li></ul>
+                        <a class="code-link" href="https://github.com/vibhastallapalli/PID-ControlProject" target="_blank" rel="noopener">View code ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <div class="section-head">
+                <p class="kicker">03</p>
+                <h2>Skills</h2>
+            </div>
+            <div class="skills">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <p>Python, SQL, TypeScript, JavaScript, C++, C, Arduino C++, MATLAB</p>
+                </div>
+                <div class="skill-group">
+                    <h3>ML &amp; Data</h3>
+                    <p>scikit-learn, XGBoost, pandas, NumPy, statsmodels, feature engineering, SQLite, ETL pipelines</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Quant</h3>
+                    <p>Black-Scholes, Greeks, Monte Carlo, Sharpe ratio, backtesting</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Apps &amp; Tools</h3>
+                    <p>React, Node.js, Electron, Flask, Streamlit, Plotly, Chart.js, Playwright, llama.cpp</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Hardware &amp; Mechanical</h3>
+                    <p>SolidWorks, Onshape, Fusion 360, FEA, GD&amp;T, PID control, embedded systems, PPG/IMU sensors, machining</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Education</h3>
+                    <p>BASc Nanotechnology Engineering, University of Waterloo · Sep 2025 – Present</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME -->
+        <section id="resume" class="section">
+            <div class="section-head">
+                <p class="kicker">04</p>
+                <h2>Resumes</h2>
+            </div>
+            <p class="section-intro">Pick the one closest to the role.</p>
+            <div class="resumes">
+                <a class="resume-card" href="Assets/Resume_Vibhas_Tallapalli_Data.pdf" target="_blank" rel="noopener">
+                    <span class="resume-title">Data &amp; ML</span>
+                    <span class="resume-desc">Churn predictor, World Cup model, Clearview, Probable</span>
+                    <span class="resume-open">Open PDF ↗</span>
+                </a>
+                <a class="resume-card" href="Assets/Resume_Vibhas_Tallapalli_Software.pdf" target="_blank" rel="noopener">
+                    <span class="resume-title">Software &amp; AI</span>
+                    <span class="resume-desc">Clearview, Probable, World Cup model, Vouch</span>
+                    <span class="resume-open">Open PDF ↗</span>
+                </a>
+                <a class="resume-card" href="Assets/Resume_mech.pdf" target="_blank" rel="noopener">
+                    <span class="resume-title">Mechanical &amp; Embedded</span>
+                    <span class="resume-desc">Linear Automation, design teams, hardware projects</span>
+                    <span class="resume-open">Open PDF ↗</span>
                 </a>
             </div>
-        </div>
-    </nav>
-
-    <main>
-    <!-- Hero -->
-    <section id="main-content" class="hero container">
-        <div class="hero-grid">
-            <div class="hero-content">
-                <h1>Vibhas Tallapalli</h1>
-                <div class="hero-subtitle gold">
-                    <img src="Assets/loo.png" alt="University of Waterloo logo" class="hero-uw-logo">
-                    <span>University of Waterloo | Engineering</span>
-                </div>
-                <div class="hero-focus">Engineering · Quantitative Finance · Systems</div>
-                <p class="hero-desc">Engineering student at Waterloo, currently at Linear Automation as an Engineering Co-op. Interested in quantitative finance, systems design, and building things that actually work.</p>
-                <div class="hero-btns">
-                    <a href="#experiences" class="btn btn-primary">View Experiences</a>
-                    <a href="#projects" class="btn btn-secondary">View Technical Projects</a>
-                    <a href="#" onclick="openResumeModal(); return false;" class="btn btn-secondary">View Resume</a>
-                </div>
-            </div>
-            <img src="Assets/headshot1.jpg" alt="Vibhas Tallapalli" class="hero-img">
-        </div>
-    </section>
-
-    <!-- About + Skills -->
-    <section class="about-section">
-        <div class="container about-grid">
-            <div>
-                <h2>Engineering Meets <span class="gold">Finance</span></h2>
-                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">I'm an engineering student at Waterloo who builds quantitative finance tools and trading systems on the side. Currently on co-op at Linear Automation working with automotive giants such as Honda on structural component design and manufacturing analytics.</p>
-                <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #333;">
-                    <h3 style="font-size: 1.2rem; margin-bottom: 1rem; color: #fff;">Technical Toolkit</h3>
-                    <div class="skill-row">
-                        <span class="skill-cat">Quantitative</span>
-                        <div class="skill-list">Black-Scholes, Greeks, Monte Carlo, Sharpe Ratio, Backtesting, SQL</div>
-                    </div>
-                    <div class="skill-row">
-                        <span class="skill-cat">Software</span>
-                        <div class="skill-list">Python, C++, Flask, Playwright, Streamlit, SQLite, pandas, MATLAB, JavaScript</div>
-                    </div>
-                    <div class="skill-row">
-                        <span class="skill-cat">Engineering</span>
-                        <div class="skill-list">SolidWorks, FEA, GD&amp;T, Onshape, 3D Printing, Embedded Systems</div>
-                    </div>
-                </div>
-            </div>
-            <img src="Assets/carbon.jpg" alt="Carbon Fibre Workshop" class="about-feature-img" loading="lazy">
-        </div>
-    </section>
-
-    <!-- Experiences -->
-    <section id="experiences" class="container section-pad">
-        <h2>Experiences</h2>
-
-        <!-- Linear Automation -->
-        <div class="exp-strip">
-            <div class="exp-strip-img-wrap">
-                <img src="Assets/lienar_card.png" alt="Linear Automation" class="exp-strip-img" style="object-position: center 40%;" loading="lazy">
-            </div>
-            <div class="exp-strip-content">
-                <div class="exp-strip-top">
-                    <div>
-                        <div class="exp-strip-company">Linear Automation Inc.</div>
-                        <div class="exp-strip-role">Mechanical Engineer Co-op</div>
-                    </div>
-                    <div class="exp-strip-date">Apr 2026 – Present</div>
-                </div>
-                <div class="proj-grid-skills">
-                    <span class="proj-grid-pill">SolidWorks</span>
-                    <span class="proj-grid-pill">FEA</span>
-                    <span class="proj-grid-pill">MATLAB</span>
-                    <span class="proj-grid-pill">GD&amp;T</span>
-                    <span class="proj-grid-pill">SQL</span>
-                    <span class="proj-grid-pill">Python</span>
-                </div>
-                <ul class="exp-strip-bullets">
-                    <li>FEA on Honda frame components, cutting weight through geometry and material iteration</li>
-                    <li>SQL defect analysis surfaced a rogue machine; calibration fix cut the plant rejection rate</li>
-                    <li>Python automation eliminated most of the team's manual drawing precision review</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Waterloop -->
-        <div class="exp-strip">
-            <div class="exp-strip-img-wrap">
-                <img src="Assets/Carbonfibre.jpg" alt="Waterloop" class="exp-strip-img" loading="lazy">
-            </div>
-            <div class="exp-strip-content">
-                <div class="exp-strip-top">
-                    <div>
-                        <div class="exp-strip-company">Waterloop</div>
-                        <div class="exp-strip-role">Mechanical Engineer</div>
-                    </div>
-                    <div class="exp-strip-date">2025</div>
-                </div>
-                <div class="proj-grid-skills">
-                    <span class="proj-grid-pill">Onshape</span>
-                    <span class="proj-grid-pill">CAD Assembly</span>
-                    <span class="proj-grid-pill">Machining</span>
-                    <span class="proj-grid-pill">Carbon Fiber</span>
-                    <span class="proj-grid-pill">3D Printing</span>
-                </div>
-                <ul class="exp-strip-bullets">
-                    <li>Integrated pod braking system into Onshape with mate constraints and clearance checks</li>
-                    <li>Machined aluminum brake clamps and brackets on mill and lathe</li>
-                    <li>Cut mounting openings in carbon-fiber panels and 3D-printed enclosure test parts</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Electrium -->
-        <div class="exp-strip">
-            <div class="exp-strip-img-wrap">
-                <img src="Assets/cade.jpg" alt="Electrium Mobility" class="exp-strip-img" loading="lazy">
-            </div>
-            <div class="exp-strip-content">
-                <div class="exp-strip-top">
-                    <div>
-                        <div class="exp-strip-company">Electrium Mobility</div>
-                        <div class="exp-strip-role">Hardware Design Engineer</div>
-                    </div>
-                    <div class="exp-strip-date">2025</div>
-                </div>
-                <div class="proj-grid-skills">
-                    <span class="proj-grid-pill">SolidWorks</span>
-                    <span class="proj-grid-pill">Onshape</span>
-                    <span class="proj-grid-pill">Fusion 360</span>
-                    <span class="proj-grid-pill">3D Printing</span>
-                    <span class="proj-grid-pill">Mechanical Packaging</span>
-                </div>
-                <ul class="exp-strip-bullets">
-                    <li>Modeled battery enclosure in SolidWorks and iterated 3D-printed mounts for interference-free fitment</li>
-                    <li>Managed master CAD assembly across SolidWorks, Onshape, and Fusion 360</li>
-                    <li>Full frame surface prep and final assembly of handlebars, brakes, and electrical routing</li>
-                </ul>
-            </div>
-        </div>
-        <!-- IntegraYouth -->
-        <div class="exp-strip">
-            <div class="exp-strip-logo-wrap">
-                <img src="https://static.wixstatic.com/media/79cc67_2ec14e89f80b44209040c2973d8f4682~mv2.png" alt="IntegraYouth" class="exp-strip-logo" loading="lazy">
-            </div>
-            <div class="exp-strip-content">
-                <div class="exp-strip-top">
-                    <div>
-                        <div class="exp-strip-company">IntegraYouth</div>
-                        <div class="exp-strip-role">Secretary &amp; Blog Writer</div>
-                    </div>
-                    <div class="exp-strip-date">June 2024 – Present</div>
-                </div>
-                <div class="proj-grid-skills">
-                    <span class="proj-grid-pill">Outreach</span>
-                    <span class="proj-grid-pill">Public Speaking</span>
-                    <span class="proj-grid-pill">Event Planning</span>
-                    <span class="proj-grid-pill">Content Writing</span>
-                </div>
-                <ul class="exp-strip-bullets">
-                    <li>Wrote blog posts on programs and impact, growing outreach through consistent publishing</li>
-                    <li>Supported Secretary-team operations, communications, and event scheduling</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="about-section">
-        <div class="container section-pad">
-            <h2>Projects</h2>
-            <div class="all-projects-grid">
-
-                <div class="proj-grid-card">
-                    <img src="Assets/Main_Backtester.png" alt="Crypto Backtester" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Algorithmic Crypto Backtester</h3>
-                        <p class="proj-grid-desc">3 strategies across 3 years of OHLCV data. Found a hidden risk/reward problem masking a 58% win rate. Restructured position sizing into profitability.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">Python</span>
-                            <span class="proj-grid-pill">pandas</span>
-                            <span class="proj-grid-pill">Streamlit</span>
-                            <span class="proj-grid-pill">SQLite</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/crypto-backtester" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for Algorithmic Crypto Backtester (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/Black_scholes_dashboard.png" alt="Black-Scholes Dashboard" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Black-Scholes Options Dashboard</h3>
-                        <p class="proj-grid-desc">C++ pricing engine for 5 equities. All 4 Greeks computed in real time with zero external math libraries. Recalculates every 2 seconds.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">C++</span>
-                            <span class="proj-grid-pill">JavaScript</span>
-                            <span class="proj-grid-pill">SQLite</span>
-                            <span class="proj-grid-pill">Chart.js</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/black-scholes" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for Black-Scholes Options Dashboard (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/Job_bot_dashboard.png" alt="Job Application Bot" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Job Application Automation Bot</h3>
-                        <p class="proj-grid-desc">Full-stack bot cutting per-application time from 15 min to 30 seconds. Scrapes LinkedIn, auto-submits, generates tailored cover responses via Claude AI.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">Python</span>
-                            <span class="proj-grid-pill">Flask</span>
-                            <span class="proj-grid-pill">Playwright</span>
-                            <span class="proj-grid-pill">Claude AI</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/Job-Bot" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for Job Application Automation Bot (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/Sensor_main.png" alt="Kalman Filter" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Kalman Filter Sensor Fusion</h3>
-                        <p class="proj-grid-desc">Physics-based GPS and accelerometer fusion achieving 93.7% RMS error reduction. Full filter from scratch at 100 Hz over 10 seconds.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">Python</span>
-                            <span class="proj-grid-pill">NumPy</span>
-                            <span class="proj-grid-pill">Matplotlib</span>
-                            <span class="proj-grid-pill">Kalman Filter</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/kalman-filter-sensor-fusion" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for Kalman Filter Sensor Fusion (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/PID11.jpg" alt="E-Bike Speed Control" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">E-Bike Speed Control</h3>
-                        <p class="proj-grid-desc">Physics-based PID simulation for speed tracking under load. Discrete controller with anti-windup, modeled aero drag and resistive forces across step changes.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">C++</span>
-                            <span class="proj-grid-pill">PID Control</span>
-                            <span class="proj-grid-pill">Python</span>
-                            <span class="proj-grid-pill">Simulation</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/PID-ControlProject" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for E-Bike Speed Control (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/smart_timer_proj.jpeg" alt="Smart Study Timer" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Smart Study Focus Timer</h3>
-                        <p class="proj-grid-desc">Arduino sensor system with presence detection and LED break reminders. Custom 3D-printed enclosure. Validated through repeated exam-period use.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">Arduino</span>
-                            <span class="proj-grid-pill">C++</span>
-                            <span class="proj-grid-pill">3D Printing</span>
-                            <span class="proj-grid-pill">PCB</span>
-                        </div>
-                        <a href="https://github.com/vibhastallapalli/PCB-Sensor-Project" target="_blank" rel="noopener" class="proj-grid-link" aria-label="View code for Smart Study Focus Timer (opens in a new tab)">View Code ↗</a>
-                    </div>
-                </div>
-
-                <div class="proj-grid-card">
-                    <img src="Assets/na.png" alt="Energy Collecting Turbine" class="proj-grid-img" loading="lazy">
-                    <div class="proj-grid-content">
-                        <h3 class="proj-grid-title">Energy Collecting Turbine</h3>
-                        <p class="proj-grid-desc">Vertical axis wind turbine designed in CAD, fabricated with PVC and Nylon, and connected to a generator circuit to produce DC output during wind testing.</p>
-                        <div class="proj-grid-skills">
-                            <span class="proj-grid-pill">CAD</span>
-                            <span class="proj-grid-pill">Fabrication</span>
-                            <span class="proj-grid-pill">Electromechanical</span>
-                            <span class="proj-grid-pill">Material Selection</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
+        </section>
     </main>
-    <!-- Resume Modal -->
-    <div id="resumeModal" class="resume-modal-backdrop" onclick="handleBackdropClick(event)">
-        <div class="resume-modal-box" role="dialog" aria-modal="true" aria-label="Resume preview">
-            <button class="resume-modal-close" onclick="closeResumeModal()" aria-label="Close resume preview">&times;</button>
-            <iframe src="Assets/Resume_mech.pdf" class="resume-modal-iframe" title="Vibhas Tallapalli resume"></iframe>
-        </div>
-    </div>
+
+    <footer class="footer">
+        <p>Vibhas Tallapalli · <a href="mailto:vtallapa@uwaterloo.ca">vtallapa@uwaterloo.ca</a> · <a href="https://github.com/vibhastallapalli" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/vibhas-tallapalli-168b0a320/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </footer>
 
     <script>
-        function openResumeModal() {
-            document.getElementById('resumeModal').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-        function closeResumeModal() {
-            document.getElementById('resumeModal').classList.remove('active');
-            document.body.style.overflow = '';
-        }
-        function handleBackdropClick(e) {
-            if (e.target === document.getElementById('resumeModal')) closeResumeModal();
-        }
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeResumeModal();
-        });
+        (function () {
+            const chips = document.querySelectorAll('.chip');
+            const cards = document.querySelectorAll('.project');
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                const f = chip.dataset.filter;
+                chips.forEach(c => {
+                    const on = c === chip;
+                    c.classList.toggle('is-active', on);
+                    c.setAttribute('aria-pressed', on);
+                });
+                cards.forEach(card => {
+                    const show = f === 'all' || card.dataset.tags.split(' ').includes(f);
+                    card.hidden = !show;
+                });
+                if (history.replaceState) history.replaceState(null, '', f === 'all' ? '#projects' : '#projects?' + f);
+            }));
+            // Allow deep links like /#projects?quant for track-specific applications
+            const m = location.hash.match(/^#projects\?(\w+)/);
+            if (m) {
+                const target = document.querySelector('.chip[data-filter="' + m[1] + '"]');
+                if (target) { target.click(); document.getElementById('projects').scrollIntoView(); }
+            }
+        })();
     </script>
 </body>
 
