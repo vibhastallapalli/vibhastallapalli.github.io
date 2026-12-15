@@ -74,19 +74,10 @@ h2.sub { font-size: 1.25rem; color: var(--ink-3); margin: 2.4rem 0 1rem; font-we
 .thumbs img { height: 120px; width: auto; max-width: 220px; object-fit: cover; border: 1px solid var(--rule); background: #fff; }
 
 /* ---- projects ---- */
-.filter { font-size: .95rem; color: var(--ink-3); margin: -.6rem 0 1.4rem; }
-.filter button {
-    font: inherit; color: var(--ink-2); background: none; border: 0; cursor: pointer;
-    padding: .05rem .25rem; margin: 0 .1rem;
-}
-.filter button:hover { color: var(--ink); }
-.filter button[aria-pressed="true"] { color: var(--ink); background: var(--mark); font-weight: 600; }
-
 .project {
     display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.2rem;
     padding: 2rem 0; border-top: 1px solid var(--rule); align-items: start;
 }
-.project[hidden] { display: none; }
 .shot { display: block; text-decoration: none; }
 .shot:hover { background: none; }
 .shot img {
@@ -105,11 +96,8 @@ h2.sub { font-size: 1.25rem; color: var(--ink-3); margin: 2.4rem 0 1rem; font-we
 .go a { color: var(--ink); }
 
 /* ---- resume ---- */
-#resume > p { color: var(--ink-2); margin-bottom: .6rem; }
-.resumes { list-style: none; margin-bottom: 2.4rem; }
-.resumes li { padding: .55rem 0; border-bottom: 1px dashed var(--rule); }
-.resumes a { font-weight: 600; margin-right: .6rem; }
-.resumes span { color: var(--ink-3); font-size: .92rem; }
+#resume > p { margin-bottom: 2rem; }
+.resume-link a { font-weight: 600; font-size: 1.05rem; }
 .skills { display: grid; grid-template-columns: 150px 1fr; gap: .45rem 2.2rem; font-size: .95rem; }
 .skills dt { font: .85rem/1.9 var(--mono); color: var(--ink-3); }
 .skills dd { color: var(--ink-2); }
